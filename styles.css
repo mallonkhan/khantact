@@ -2882,8 +2882,3 @@ h1 {
     object-position: left top !important;
   }
 }
-/* Navigation back to the employer-facing homepage from the personal room. */
-.creative-room-home{position:fixed;z-index:100;top:12px;left:14px;display:inline-flex;align-items:center;gap:8px;padding:8px 12px;border:1px solid rgba(228,205,151,.55);border-radius:999px;background:rgba(12,13,18,.9);color:#f2ead7;font:600 11px/1.2 Arial,sans-serif;text-decoration:none;box-shadow:0 5px 22px rgba(0,0,0,.28);backdrop-filter:blur(10px)}
-.creative-room-home:hover{background:#25242a;border-color:#e4cd97;color:#fff}
-.creative-room-home:focus-visible{outline:2px solid #e4cd97;outline-offset:3px}
-@media(max-width:600px){.creative-room-home{top:8px;left:8px;padding:7px 10px;font-size:10px}}
